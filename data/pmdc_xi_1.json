@@ -1,0 +1,70 @@
+{
+  "students": [
+    {
+      "id": "stu-xi1-001",
+      "rollNumber": "X1A-001",
+      "fullName": "Aarav Sharma",
+      "section": "PMDC X1A",
+      "email": "aarav.sharma@pmdc.edu",
+      "guardianContact": "+1 (555) 214-8901",
+      "photoUrl": "/src/assets/images/student_aarav_sharma_1796627839237.jpg",
+      "descriptors": [],
+      "enrolledAt": "2026-09-01T08:00:00.000Z"
+    },
+    {
+      "id": "stu-xi1-002",
+      "rollNumber": "X1A-002",
+      "fullName": "Meera Nair",
+      "section": "PMDC X1A",
+      "email": "meera.nair@pmdc.edu",
+      "guardianContact": "+1 (555) 392-4410",
+      "photoUrl": "/src/assets/images/student_meera_nair_1796627839573.jpg",
+      "descriptors": [],
+      "enrolledAt": "2026-09-01T08:05:00.000Z"
+    },
+    {
+      "id": "stu-xi1-003",
+      "rollNumber": "X1A-003",
+      "fullName": "Zain Ahmed",
+      "section": "PMDC X1A",
+      "email": "zain.ahmed@pmdc.edu",
+      "guardianContact": "+1 (555) 640-1182",
+      "photoUrl": "/src/assets/images/student_zain_ahmed_1796627840301.jpg",
+      "descriptors": [],
+      "enrolledAt": "2026-09-01T08:10:00.000Z"
+    },
+    {
+      "id": "stu-xi1-004",
+      "rollNumber": "X1A-004",
+      "fullName": "Priya Kapoor",
+      "section": "PMDC X1A",
+      "email": "priya.kapoor@pmdc.edu",
+      "guardianContact": "+1 (555) 781-3349",
+      "photoUrl": "/src/assets/images/student_priya_kapoor_1796627840307.jpg",
+      "descriptors": [],
+      "enrolledAt": "2026-09-01T08:15:00.000Z"
+    },
+    {
+      "id": "stu-xi1-005",
+      "rollNumber": "X1A-005",
+      "fullName": "Rohan Desai",
+      "section": "PMDC X1A",
+      "email": "rohan.desai@pmdc.edu",
+      "guardianContact": "+1 (555) 904-5523",
+      "photoUrl": "/src/assets/images/student_rohan_desai_1796627841131.jpg",
+      "descriptors": [],
+      "enrolledAt": "2026-09-01T08:20:00.000Z"
+    }
+  ],
+  "attendance": [],
+  "settings": {
+    "className": "PMDC X1A",
+    "academicTerm": "2026–2027 · Term 2",
+    "roomNumber": "Lab 204 · North Wing",
+    "instructorName": "Prof. S. Krishnan",
+    "sessionStartTime": "08:30",
+    "lateGraceMinutes": 10,
+    "matchThreshold": 0.48,
+    "requireLiveness": true
+  }
+}

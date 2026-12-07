@@ -1,0 +1,6 @@
+{
+  "name": "PMDC XI-1",
+  "description": "Automated student attendance system for class PMDC XI-1 using real-time facial recognition for secure check-ins, roster management, and attendance reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
